@@ -53,15 +53,19 @@ class _ExampleOneState extends State<ExampleOne> {
                         itemBuilder: (context, index) {
                           return Card(
                             child: Column(
+                              mainAxisAlignment: MainAxisAlignment.start,
+                              crossAxisAlignment: CrossAxisAlignment.start,
                               children: [
+                                Text(postList[index].userId.toString()),
+                                Text(postList[index].id.toString()),
                                 Text(
-                                  postList[index].title.toString(),
+                                  postList[index].title,
                                   style: const TextStyle(
                                       color: Colors.blue,
                                       fontWeight: FontWeight.bold,
                                       fontSize: 20),
                                 ),
-                                Text(postList[index].body.toString()),
+                                Text(postList[index].body),
                               ],
                             ),
                           );
